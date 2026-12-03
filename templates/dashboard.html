@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Caregaurd AI | Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Caregaurd AI</div>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/clinical">Clinical Data</a>
+            <a href="/financial">Financial Data</a>
+        </nav>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="welcome">
+            <h1>Welcome to Caregaurd AI</h1>
+
+            <p>
+                Your intelligent healthcare management
+                and prediction platform.
+            </p>
+        </section>
+
+        <section class="modules">
+
+            <!-- Clinical Data Card -->
+
+            <a href="/clinical" class="module-card clinical">
+
+                <div class="module-icon">🏥</div>
+
+                <h2>Clinical Data</h2>
+
+                <p>
+                    Access clinical information, health indicators
+                    and clinical prediction features.
+                </p>
+
+                <span>Explore Clinical Data →</span>
+
+            </a>
+
+
+            <!-- Financial Data Card -->
+
+            <a href="/financial" class="module-card financial">
+
+                <div class="module-icon">💰</div>
+
+                <h2>Financial Data</h2>
+
+                <p>
+                    Estimate healthcare expenses using
+                    our machine learning prediction model.
+                </p>
+
+                <span>Explore Financial Data →</span>
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Caregaurd AI | Intelligent Healthcare Platform</p>
+    </footer>
+
+</body>
+</html>
